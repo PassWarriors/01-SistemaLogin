@@ -49,18 +49,18 @@ public class TelaLogin extends JFrame {
         setSize(520, 570);
         setLocationRelativeTo(null);
 
-        painelPrincipal.setBackground(new Color(16, 24, 40));
+        painelPrincipal.setBackground(new Color(0x3F, 0x26, 0x4D));
         painelPrincipal.setBorder(BorderFactory.createEmptyBorder(35, 45, 35, 45));
         painelCartao.setBackground(Color.WHITE);
         painelCartao.setBorder(BorderFactory.createEmptyBorder(28, 32, 28, 32));
 
         JPanel painelCabecalho = new JPanel(new GridLayout(3, 1, 0, 7));
         painelCabecalho.setOpaque(false);
-        marca.setForeground(new Color(37, 99, 235));
+        marca.setForeground(new Color(0xDB, 0x46, 0x48));
         marca.setFont(new Font("SansSerif", Font.BOLD, 13));
-        titulo.setForeground(new Color(24, 35, 52));
+        titulo.setForeground(new Color(0x3F, 0x26, 0x4D));
         titulo.setFont(new Font("SansSerif", Font.BOLD, 27));
-        subtitulo.setForeground(new Color(100, 116, 139));
+        subtitulo.setForeground(new Color(0x5D, 0x27, 0x47));
         painelCabecalho.add(marca);
         painelCabecalho.add(titulo);
         painelCabecalho.add(subtitulo);
@@ -72,23 +72,25 @@ public class TelaLogin extends JFrame {
         painelCampos.add(rotuloSenha);
         painelCampos.add(campoSenha);
         painelCampos.add(mensagem);
+        rotuloUsuario.setForeground(new Color(0x5D, 0x27, 0x47));
+        rotuloSenha.setForeground(new Color(0x5D, 0x27, 0x47));
         rotuloUsuario.setFont(new Font("SansSerif", Font.BOLD, 13));
         rotuloSenha.setFont(new Font("SansSerif", Font.BOLD, 13));
         campoUsuario.setFont(new Font("SansSerif", Font.PLAIN, 14));
         campoSenha.setFont(new Font("SansSerif", Font.PLAIN, 14));
         campoUsuario.setBorder(BorderFactory.createCompoundBorder(
-                BorderFactory.createLineBorder(new Color(203, 213, 225)),
+                BorderFactory.createLineBorder(new Color(0x9F, 0x36, 0x47)),
                 BorderFactory.createEmptyBorder(8, 10, 8, 10)));
         campoSenha.setBorder(BorderFactory.createCompoundBorder(
-                BorderFactory.createLineBorder(new Color(203, 213, 225)),
+                BorderFactory.createLineBorder(new Color(0x9F, 0x36, 0x47)),
                 BorderFactory.createEmptyBorder(8, 10, 8, 10)));
-        mensagem.setForeground(new Color(185, 28, 28));
+        mensagem.setForeground(new Color(0x9F, 0x36, 0x47));
         painelCartao.add(painelCampos, BorderLayout.CENTER);
 
         JPanel painelAcao = new JPanel(new BorderLayout());
         painelAcao.setOpaque(false);
         botaoEntrar.setText("Entrar");
-        botaoEntrar.setBackground(new Color(37, 99, 235));
+        botaoEntrar.setBackground(new Color(0xDB, 0x46, 0x48));
         botaoEntrar.setForeground(Color.WHITE);
         botaoEntrar.setFont(new Font("SansSerif", Font.BOLD, 14));
         botaoEntrar.setFocusPainted(false);
