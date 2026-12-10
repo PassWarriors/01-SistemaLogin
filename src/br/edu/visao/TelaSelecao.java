@@ -14,7 +14,7 @@ import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
-/** Tela de seleção. Os programas podem ser conectados quando forem implementados. */
+
 public class TelaSelecao extends JFrame {
     private final Usuario usuario;
     private final Autenticador autenticador;
@@ -36,13 +36,13 @@ public class TelaSelecao extends JFrame {
         setSize(650, 420);
         setLocationRelativeTo(null);
         JPanel principal = new JPanel(new BorderLayout(16, 24));
-        principal.setBackground(new Color(16, 24, 40));
+        principal.setBackground(new Color(0x3F, 0x26, 0x4D));
         principal.setBorder(BorderFactory.createEmptyBorder(32, 38, 28, 38));
 
         titulo.setText("Olá, " + usuario.getNome() + "!");
         titulo.setForeground(Color.WHITE);
         titulo.setFont(new Font("SansSerif", Font.BOLD, 27));
-        instrucao.setForeground(new Color(203, 213, 225));
+        instrucao.setForeground(new Color(0xFB, 0x95, 0x53));
         instrucao.setFont(new Font("SansSerif", Font.PLAIN, 14));
         JPanel cabecalho = new JPanel(new GridLayout(2, 1, 0, 8));
         cabecalho.setOpaque(false);
@@ -71,7 +71,8 @@ public class TelaSelecao extends JFrame {
 
     private void configurarBotaoPrograma(JButton botao) {
         botao.setBackground(Color.WHITE);
-        botao.setForeground(new Color(30, 41, 59));
+        botao.setForeground(new Color(0x5D, 0x27, 0x47));
+        botao.setBorder(BorderFactory.createLineBorder(new Color(0xDB, 0x46, 0x48), 2));
         botao.setFont(new Font("SansSerif", Font.BOLD, 17));
         botao.setFocusPainted(false);
     }
